@@ -1,15 +1,17 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// 旧灯塔之夜 — make.fun best-point-and-click-game-20261206-2000 entry (Node 22, standard
+// library only). The game is this directory's game/ folder: plain static files a desktop browser
+// loads offline (game/index.html and its ES modules, no library and no network request). The
+// program hands it in: it copies game/ and screenshots/ from beside this file to /output and
+// writes /output/dossier.json, the summary the judge reads, with the vendored make.fun library.
+// The game: a stormy night at a lighthouse. The keeper finds a brass key in his coat, opens a
+// drawer for the lens, takes lamp oil from a shelf, oils the lamp, fits the lens, strikes a
+// match to light it, then signals the ship from the window — all before the 300-second timer
+// runs out and the ship hits the rocks. Seven hotspots, an inventory, Chinese dialogue, a cat
+// that blinks and wags its tail, and WebAudio sound effects. Screenshots live in screenshots/
+// (the first by name is the cover).
 //
-// Serve it locally with `node serve.ts`, then open http://localhost:8080.
-// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
+// Serve it locally: `node serve.ts`, then open http://localhost:8080.
+// Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output, so a local run is:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
